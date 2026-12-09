@@ -28,5 +28,10 @@ namespace Proyecto_final
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
 		}
+		
+		void TsbSalirClick(object sender, EventArgs e)
+		{
+			Application.Exit();
+		}
 	}
 }
