@@ -89,6 +89,7 @@ namespace Proyecto_final
 			this.tsbSalir.Name = "tsbSalir";
 			this.tsbSalir.Size = new System.Drawing.Size(58, 24);
 			this.tsbSalir.Text = "Salir";
+			this.tsbSalir.Click += new System.EventHandler(this.TsbSalirClick);
 			// 
 			// Contenedor
 			// 
